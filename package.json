@@ -2,6 +2,7 @@
   "name": "response-as-a-service",
   "version": "0.1.0",
   "private": true,
+  "proxy": "https://login.salesforce.com",
   "dependencies": {
     "@headlessui/react": "^2.2.8",
     "@testing-library/dom": "^10.4.1",

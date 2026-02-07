@@ -8,13 +8,16 @@ import {
   BarChart3,
   Settings,
   Shield,
-  Zap
+  Zap,
+  Database
 } from 'lucide-react';
 import { clsx } from 'clsx';
 
 const navigation = [
   { name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
   { name: 'Alerts', href: '/alerts', icon: AlertTriangle },
+  { name: 'Salesforce Alerts', href: '/salesforce-alerts', icon: Database },
+  { name: 'Salesforce Setup', href: '/salesforce-setup', icon: Settings },
   { name: 'Generator', href: '/generator', icon: Wand2 },
   { name: 'Kit Library', href: '/library', icon: Library },
   { name: 'Analytics', href: '/analytics', icon: BarChart3 },

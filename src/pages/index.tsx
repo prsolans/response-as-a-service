@@ -3,6 +3,8 @@ import React from 'react';
 export { Dashboard } from './Dashboard';
 export { Alerts } from './Alerts';
 export { Generator } from './Generator';
+export { SalesforceAlerts } from './SalesforceAlerts';
+export { SalesforceSetup } from './SalesforceSetup';
 
 // Temporary placeholder function components
 

@@ -6,12 +6,15 @@ import {
   Dashboard,
   Alerts,
   Generator,
+  SalesforceAlerts,
+  SalesforceSetup,
   Library,
   Analytics,
   Admin,
   Settings,
   KitDetail
 } from './pages';
+import { SalesforceExternalCallback } from './components/SalesforceExternalCallback';
 
 function App() {
   return (
@@ -22,9 +25,14 @@ function App() {
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
 
           {/* Main application routes */}
+          {/* OAuth callback - outside of Layout */}
+          <Route path="/auth/salesforce/callback" element={<SalesforceExternalCallback />} />
+
           <Route path="/" element={<Layout />}>
             <Route path="dashboard" element={<Dashboard />} />
             <Route path="alerts" element={<Alerts />} />
+            <Route path="salesforce-alerts" element={<SalesforceAlerts />} />
+            <Route path="salesforce-setup" element={<SalesforceSetup />} />
             <Route path="generator" element={<Generator />} />
             <Route path="library" element={<Library />} />
             <Route path="kit/:id" element={<KitDetail />} />
